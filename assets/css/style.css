@@ -12772,3 +12772,42 @@ body {
   }
 
 }
+
+/* FIX: CURAÇAO GUIDE PAGE FOOTER */
+
+body:has(.curacao-guide) {
+  height: auto;
+  min-height: 100vh;
+}
+
+.curacao-guide {
+  flex: 0 0 auto;
+  overflow: visible;
+}
+
+.guide-page-footer {
+  display: block !important;
+  position: relative;
+  width: 100%;
+  flex-shrink: 0;
+  visibility: visible;
+  opacity: 1;
+  background-color: #0F514F;
+  color: #FFFFFF;
+  padding: 40px 20px;
+  text-align: center;
+  z-index: 1;
+}
+
+.guide-page-footer p {
+  color: #FFFFFF;
+}
+
+.guide-page-footer a {
+  color: #D8AE5E;
+  text-decoration: none;
+}
+
+.guide-page-footer a:hover {
+  text-decoration: underline;
+}
