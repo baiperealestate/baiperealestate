@@ -13103,152 +13103,172 @@ body:has(.curacao-guide) {
 }
 
 
-/* =========================================================
-   BAI PE REAL ESTATE
-   RESOURCE PAGE HERO
-   Mortgage Banks & Notaries
-========================================================= */
+/* =====================================================
+   BAI PE REAL ESTATE – RESOURCE PAGE HERO
+   Used by mortgage-banks.html and notaries.html
+===================================================== */
 
 .bp-resource-hero {
-  position: relative;
-  padding: 75px 0;
-  background: #F4F6FC;
-  overflow: hidden;
+    width: 100%;
+    padding: 65px 0;
+    background: #F4F6FC;
+    overflow: hidden;
+}
+
+.bp-resource-hero .container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 25px;
+    padding-right: 25px;
+    box-sizing: border-box;
 }
 
 .bp-resource-hero-grid {
-  display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
-  align-items: center;
-  gap: 65px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 55px;
+    width: 100%;
 }
 
 .bp-resource-hero-content {
-  max-width: 650px;
+    width: 100%;
+    max-width: 560px;
+    min-width: 0;
 }
 
 .bp-resource-eyebrow {
-  display: inline-block;
-  margin-bottom: 18px;
-  color: #B58A3D;
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 2px;
-  text-transform: uppercase;
+    display: inline-block;
+    margin-bottom: 18px;
+    color: #B58A3D;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    line-height: 1.5;
+    text-transform: uppercase;
 }
 
 .bp-resource-hero-content h1 {
-  margin: 0 0 22px;
-  color: #0F514F;
-  font-size: clamp(2.5rem, 4.5vw, 3.8rem);
-  line-height: 1.12;
-  letter-spacing: -1px;
+    margin: 0 0 22px;
+    color: #0F514F;
+    font-size: clamp(36px, 4vw, 54px);
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -1.2px;
+    overflow-wrap: break-word;
 }
 
 .bp-resource-hero-content p {
-  max-width: 590px;
-  margin: 0 0 28px;
-  color: #555;
-  font-size: 1.02rem;
-  line-height: 1.85;
+    max-width: 540px;
+    margin: 0 0 28px;
+    color: #555;
+    font-size: 16px;
+    line-height: 1.8;
 }
 
 .bp-resource-hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
 }
 
 .bp-resource-hero-actions .btn {
-  display: inline-block;
-  text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 12px 25px;
+    box-sizing: border-box;
+    text-decoration: none;
 }
 
+/* HERO IMAGE */
+
 .bp-resource-hero-media {
-  position: relative;
-  width: 100%;
-  min-height: 390px;
-  overflow: hidden;
-  border-radius: 10px;
-  background: #E5EBE9;
-  box-shadow: 0 18px 45px rgba(15, 81, 79, 0.12);
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #E5EBE9;
+    box-shadow: 0 15px 40px rgba(15, 81, 79, 0.12);
 }
 
 .bp-resource-hero-media img {
-  display: block;
-  width: 100%;
-  height: 430px;
-  object-fit: cover;
-  object-position: center;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
 }
-
-/* Subtle gold detail */
 
 .bp-resource-hero-media::after {
-  content: "";
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  height: 5px;
-  background: #D8AE5E;
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: #D8AE5E;
 }
 
-/* Tablet */
+/* TABLET */
 
-@media screen and (max-width: 900px) {
-  .bp-resource-hero {
-    padding: 60px 0;
-  }
+@media (max-width: 900px) {
+    .bp-resource-hero {
+        padding: 55px 0;
+    }
 
-  .bp-resource-hero-grid {
-    grid-template-columns: 1fr 1fr;
-    gap: 35px;
-  }
+    .bp-resource-hero-grid {
+        gap: 30px;
+    }
 
-  .bp-resource-hero-content h1 {
-    font-size: clamp(2.1rem, 4vw, 3rem);
-  }
+    .bp-resource-hero-content h1 {
+        font-size: clamp(32px, 4vw, 42px);
+    }
 
-  .bp-resource-hero-media {
-    min-height: 340px;
-  }
-
-  .bp-resource-hero-media img {
-    height: 360px;
-  }
+    .bp-resource-hero-content p {
+        font-size: 15px;
+    }
 }
 
-/* Mobile */
+/* MOBILE */
 
-@media screen and (max-width: 650px) {
-  .bp-resource-hero {
-    padding: 48px 0 55px;
-  }
+@media (max-width: 650px) {
+    .bp-resource-hero {
+        padding: 42px 0 48px;
+    }
 
-  .bp-resource-hero-grid {
-    grid-template-columns: 1fr;
-    gap: 30px;
-  }
+    .bp-resource-hero .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
 
-  .bp-resource-hero-content {
-    max-width: 100%;
-  }
+    .bp-resource-hero-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
 
-  .bp-resource-hero-content h1 {
-    font-size: 2.35rem;
-  }
+    .bp-resource-hero-content {
+        max-width: 100%;
+    }
 
-  .bp-resource-hero-content p {
-    font-size: 0.96rem;
-  }
+    .bp-resource-hero-content h1 {
+        font-size: clamp(32px, 8vw, 40px);
+        line-height: 1.15;
+        letter-spacing: -0.7px;
+    }
 
-  .bp-resource-hero-media {
-    min-height: 250px;
-  }
+    .bp-resource-hero-content p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
 
-  .bp-resource-hero-media img {
-    height: 280px;
-  }
+    .bp-resource-hero-media {
+        aspect-ratio: 16 / 10;
+        width: 100%;
+    }
 }
