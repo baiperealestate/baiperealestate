@@ -13101,3 +13101,154 @@ body:has(.curacao-guide) {
     padding: 20px;
   }
 }
+
+
+/* =========================================================
+   BAI PE REAL ESTATE
+   RESOURCE PAGE HERO
+   Mortgage Banks & Notaries
+========================================================= */
+
+.bp-resource-hero {
+  position: relative;
+  padding: 75px 0;
+  background: #F4F6FC;
+  overflow: hidden;
+}
+
+.bp-resource-hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.bp-resource-hero-content {
+  max-width: 650px;
+}
+
+.bp-resource-eyebrow {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: #B58A3D;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.bp-resource-hero-content h1 {
+  margin: 0 0 22px;
+  color: #0F514F;
+  font-size: clamp(2.5rem, 4.5vw, 3.8rem);
+  line-height: 1.12;
+  letter-spacing: -1px;
+}
+
+.bp-resource-hero-content p {
+  max-width: 590px;
+  margin: 0 0 28px;
+  color: #555;
+  font-size: 1.02rem;
+  line-height: 1.85;
+}
+
+.bp-resource-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 15px;
+}
+
+.bp-resource-hero-actions .btn {
+  display: inline-block;
+  text-decoration: none;
+}
+
+.bp-resource-hero-media {
+  position: relative;
+  width: 100%;
+  min-height: 390px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #E5EBE9;
+  box-shadow: 0 18px 45px rgba(15, 81, 79, 0.12);
+}
+
+.bp-resource-hero-media img {
+  display: block;
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Subtle gold detail */
+
+.bp-resource-hero-media::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: #D8AE5E;
+}
+
+/* Tablet */
+
+@media screen and (max-width: 900px) {
+  .bp-resource-hero {
+    padding: 60px 0;
+  }
+
+  .bp-resource-hero-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+  }
+
+  .bp-resource-hero-content h1 {
+    font-size: clamp(2.1rem, 4vw, 3rem);
+  }
+
+  .bp-resource-hero-media {
+    min-height: 340px;
+  }
+
+  .bp-resource-hero-media img {
+    height: 360px;
+  }
+}
+
+/* Mobile */
+
+@media screen and (max-width: 650px) {
+  .bp-resource-hero {
+    padding: 48px 0 55px;
+  }
+
+  .bp-resource-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .bp-resource-hero-content {
+    max-width: 100%;
+  }
+
+  .bp-resource-hero-content h1 {
+    font-size: 2.35rem;
+  }
+
+  .bp-resource-hero-content p {
+    font-size: 0.96rem;
+  }
+
+  .bp-resource-hero-media {
+    min-height: 250px;
+  }
+
+  .bp-resource-hero-media img {
+    height: 280px;
+  }
+}
