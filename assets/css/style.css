@@ -11444,3 +11444,1323 @@ body {
     transition: none;
   }
 }
+
+
+/* =========================================================
+   BAI PE REAL ESTATE
+   CURACAO REAL ESTATE GUIDE
+   buying-selling-guide.html
+   ========================================================= */
+
+.curacao-guide {
+  --guide-green: #0F514F;
+  --guide-gold: #D8AE5E;
+  --guide-light: #F4F6FC;
+  --guide-white: #FFFFFF;
+  --guide-text: #343B3A;
+  --guide-muted: #697574;
+
+  width: 100%;
+  overflow: hidden;
+  background: var(--guide-light);
+}
+
+.curacao-guide * {
+  box-sizing: border-box;
+}
+
+.curacao-guide a {
+  text-decoration: none;
+}
+
+.curacao-guide p {
+  line-height: 1.8;
+}
+
+.guide-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.guide-section-padding {
+  padding: 100px 0;
+}
+
+.guide-eyebrow,
+.guide-eyebrow-dark {
+  display: inline-block;
+  margin-bottom: 18px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+.guide-eyebrow {
+  color: var(--guide-gold);
+}
+
+.guide-eyebrow-dark {
+  color: var(--guide-green);
+}
+
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.guide-hub-hero {
+  position: relative;
+  min-height: 690px;
+  height: 82vh;
+  max-height: 850px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+  background: var(--guide-green);
+}
+
+.guide-hub-hero-image {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.guide-hub-hero-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+.guide-hub-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(5, 37, 36, .92) 0%,
+      rgba(5, 37, 36, .78) 42%,
+      rgba(5, 37, 36, .38) 100%
+    );
+}
+
+.guide-hub-hero-content {
+  position: relative;
+  z-index: 2;
+
+  width: 90%;
+  max-width: 1050px;
+
+  margin: 0 auto;
+  padding: 80px 0;
+
+  text-align: center;
+}
+
+.guide-hub-hero h1 {
+  max-width: 1000px;
+  margin: 0 auto 25px;
+
+  color: #FFFFFF;
+  font-size: clamp(42px, 6vw, 76px);
+  line-height: 1.08;
+  letter-spacing: -2px;
+  font-weight: 750;
+}
+
+.guide-hub-hero-content > p {
+  max-width: 760px;
+  margin: 0 auto 35px;
+
+  color: rgba(255,255,255,.91);
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.guide-hero-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.guide-hero-note {
+  display: block;
+  margin-top: 28px;
+  color: rgba(255,255,255,.8);
+  font-size: 13px;
+  letter-spacing: .5px;
+}
+
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+
+.guide-btn {
+  min-height: 52px;
+  padding: 14px 27px;
+
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 700;
+
+  transition: .25s ease;
+}
+
+.guide-btn-gold {
+  background: var(--guide-gold);
+  color: var(--guide-green);
+}
+
+.guide-btn-gold:hover {
+  background: #FFFFFF;
+  color: var(--guide-green);
+  transform: translateY(-2px);
+}
+
+.guide-btn-outline {
+  border: 1px solid rgba(255,255,255,.8);
+  background: transparent;
+  color: #FFFFFF;
+}
+
+.guide-btn-outline:hover {
+  background: #FFFFFF;
+  color: var(--guide-green);
+}
+
+.guide-btn-dark {
+  background: var(--guide-green);
+  color: #FFFFFF;
+}
+
+.guide-btn-dark:hover {
+  background: var(--guide-gold);
+  color: var(--guide-green);
+}
+
+
+/* =========================================================
+   INTRODUCTION
+   ========================================================= */
+
+.guide-introduction {
+  background: #FFFFFF;
+}
+
+.guide-intro-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 75px;
+  align-items: center;
+}
+
+.guide-intro-layout h2 {
+  margin: 0;
+  color: var(--guide-green);
+  font-size: clamp(32px, 4vw, 49px);
+  line-height: 1.2;
+}
+
+.guide-intro-layout p {
+  color: var(--guide-muted);
+  margin: 0 0 18px;
+}
+
+
+/* =========================================================
+   SECTION HEADINGS
+   ========================================================= */
+
+.guide-section-heading {
+  max-width: 780px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.guide-section-heading h2 {
+  margin: 0 0 18px;
+  color: var(--guide-green);
+  font-size: clamp(32px, 4vw, 47px);
+  line-height: 1.15;
+}
+
+.guide-section-heading p {
+  max-width: 690px;
+  margin: 0 auto;
+  color: var(--guide-muted);
+  font-size: 16px;
+}
+
+
+/* =========================================================
+   QUICK NAVIGATION
+   ========================================================= */
+
+.guide-navigation {
+  padding: 100px 0;
+  background: var(--guide-light);
+}
+
+.guide-topic-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.guide-topic {
+  min-height: 160px;
+  padding: 25px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  background: #FFFFFF;
+  border: 1px solid #E7ECEB;
+  border-radius: 9px;
+
+  transition: .25s ease;
+}
+
+.guide-topic:hover {
+  border-color: var(--guide-gold);
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(15,81,79,.08);
+}
+
+.guide-topic span {
+  color: var(--guide-gold);
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.guide-topic strong {
+  color: var(--guide-green);
+  font-size: 17px;
+}
+
+.guide-topic small {
+  color: var(--guide-muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   CONTENT SECTIONS
+   ========================================================= */
+
+.guide-content-section {
+  background: #FFFFFF;
+}
+
+.guide-financing {
+  background: var(--guide-light);
+}
+
+.guide-two-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: start;
+}
+
+.guide-text-block h3,
+.guide-information-card h3 {
+  margin: 0 0 15px;
+  color: var(--guide-green);
+  font-size: 23px;
+}
+
+.guide-text-block h3:not(:first-child) {
+  margin-top: 35px;
+}
+
+.guide-text-block p {
+  color: var(--guide-muted);
+  margin-bottom: 17px;
+}
+
+.guide-check-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.guide-check-list li {
+  position: relative;
+  padding: 10px 0 10px 29px;
+  color: var(--guide-text);
+  border-bottom: 1px solid #E8ECEB;
+}
+
+.guide-check-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  color: var(--guide-gold);
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   INFORMATION CARDS
+   ========================================================= */
+
+.guide-information-card {
+  padding: 35px;
+  background: #FFFFFF;
+  border: 1px solid #E5EAE9;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(15,81,79,.07);
+}
+
+.guide-card-label {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: #B28A42;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.guide-information-card p {
+  color: var(--guide-muted);
+}
+
+.guide-information-card ul {
+  padding-left: 20px;
+  margin: 20px 0;
+}
+
+.guide-information-card li {
+  padding: 7px 0;
+  color: var(--guide-text);
+  line-height: 1.6;
+}
+
+.guide-information-card .guide-btn {
+  margin-top: 12px;
+}
+
+.guide-small-note {
+  margin-top: 20px;
+  font-size: 12px;
+  color: var(--guide-muted);
+}
+
+
+/* =========================================================
+   PROCESS
+   ========================================================= */
+
+.guide-process {
+  margin-top: 90px;
+}
+
+.guide-process > h3,
+.guide-subheading {
+  margin-bottom: 15px;
+  color: var(--guide-green);
+  font-size: 27px;
+}
+
+.guide-process > p {
+  max-width: 800px;
+  color: var(--guide-muted);
+  margin-bottom: 35px;
+}
+
+.guide-process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin: 35px 0;
+}
+
+.guide-process-grid article {
+  padding: 25px;
+  background: var(--guide-light);
+  border-radius: 9px;
+  border-top: 3px solid var(--guide-gold);
+}
+
+.guide-process-grid article > span {
+  display: block;
+  margin-bottom: 18px;
+  color: var(--guide-gold);
+  font-weight: 800;
+  font-size: 19px;
+}
+
+.guide-process-grid h4 {
+  color: var(--guide-green);
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.guide-process-grid p {
+  color: var(--guide-muted);
+  font-size: 14px;
+  margin: 0;
+}
+
+.guide-source-note {
+  margin-top: 30px;
+  color: var(--guide-muted);
+  font-size: 13px;
+}
+
+.guide-source-note a {
+  color: var(--guide-green);
+  font-weight: 700;
+  text-decoration: underline !important;
+}
+
+
+/* =========================================================
+   CALCULATOR CALLOUT
+   ========================================================= */
+
+.guide-calculator-callout {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+
+  margin-top: 65px;
+  padding: 40px;
+
+  background: var(--guide-green);
+  border-radius: 12px;
+}
+
+.guide-calculator-callout h3 {
+  color: #FFFFFF;
+  font-size: 26px;
+  margin: 0 0 12px;
+}
+
+.guide-calculator-callout p {
+  max-width: 700px;
+  color: rgba(255,255,255,.8);
+  margin: 0;
+}
+
+.guide-calculator-callout .guide-btn {
+  flex-shrink: 0;
+}
+
+
+/* =========================================================
+   BANK LINKS
+   ========================================================= */
+
+.guide-bank-links {
+  margin-top: 75px;
+}
+
+.guide-bank-links h3 {
+  color: var(--guide-green);
+  font-size: 25px;
+}
+
+.guide-bank-links > p {
+  color: var(--guide-muted);
+}
+
+.guide-link-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.guide-link-grid a {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 23px;
+
+  background: #FFFFFF;
+  border: 1px solid #E5EAE9;
+  border-radius: 8px;
+
+  transition: .25s ease;
+}
+
+.guide-link-grid a:hover {
+  border-color: var(--guide-gold);
+  transform: translateY(-3px);
+}
+
+.guide-link-grid strong {
+  color: var(--guide-green);
+  font-size: 17px;
+}
+
+.guide-link-grid span {
+  color: var(--guide-muted);
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   COST CARDS
+   ========================================================= */
+
+.guide-cost-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.guide-cost-card {
+  padding: 30px;
+  background: var(--guide-light);
+  border-radius: 10px;
+  border: 1px solid #E6EBEA;
+}
+
+.guide-cost-card > span {
+  display: block;
+  margin-bottom: 18px;
+  color: var(--guide-gold);
+  font-weight: 800;
+}
+
+.guide-cost-card h3 {
+  color: var(--guide-green);
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.guide-cost-card p {
+  color: var(--guide-muted);
+  font-size: 14px;
+}
+
+.guide-cost-card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: var(--guide-green);
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.guide-cost-card a:hover {
+  color: #B28A42;
+}
+
+.guide-important-note {
+  margin-top: 40px;
+  padding: 25px 30px;
+  background: #F8F4EA;
+  border-left: 4px solid var(--guide-gold);
+}
+
+.guide-important-note strong {
+  display: block;
+  color: var(--guide-green);
+  margin-bottom: 9px;
+}
+
+.guide-important-note p {
+  color: var(--guide-text);
+  margin: 0;
+}
+
+.guide-important-note a {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--guide-green);
+  font-weight: 700;
+}
+
+.guide-tax-callout {
+  margin-top: 35px;
+  padding: 35px;
+  background: var(--guide-light);
+  border-radius: 10px;
+}
+
+.guide-tax-callout h3 {
+  color: var(--guide-green);
+}
+
+.guide-tax-callout p {
+  color: var(--guide-muted);
+  max-width: 750px;
+}
+
+
+/* =========================================================
+   OWNERSHIP
+   ========================================================= */
+
+.guide-ownership {
+  background: var(--guide-light);
+}
+
+.guide-ownership-card {
+  padding: 35px;
+  background: #FFFFFF;
+  border-radius: 10px;
+  border: 1px solid #E5EAE9;
+}
+
+.guide-ownership-card h3 {
+  color: var(--guide-green);
+  font-size: 23px;
+}
+
+.guide-ownership-card p {
+  color: var(--guide-muted);
+}
+
+.guide-subheading {
+  margin-top: 70px;
+}
+
+.guide-due-diligence-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.guide-due-diligence-grid > div {
+  padding: 25px;
+  background: #FFFFFF;
+  border-radius: 8px;
+}
+
+.guide-due-diligence-grid strong {
+  color: var(--guide-green);
+}
+
+.guide-due-diligence-grid p {
+  color: var(--guide-muted);
+  font-size: 14px;
+  margin: 8px 0 0;
+}
+
+
+/* =========================================================
+   SELLING
+   ========================================================= */
+
+.guide-image-card {
+  overflow: hidden;
+  background: #FFFFFF;
+  border-radius: 12px;
+  box-shadow: 0 12px 35px rgba(0,0,0,.08);
+}
+
+.guide-image-card img {
+  width: 100%;
+  height: 270px;
+  display: block;
+  object-fit: cover;
+}
+
+.guide-image-card > div {
+  padding: 28px;
+}
+
+.guide-image-card h3 {
+  color: var(--guide-green);
+  font-size: 23px;
+}
+
+.guide-text-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--guide-green);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.guide-text-link:hover {
+  color: #B28A42;
+}
+
+.guide-selling-process {
+  margin-top: 75px;
+}
+
+.guide-selling-process > h3 {
+  color: var(--guide-green);
+  font-size: 26px;
+}
+
+
+/* =========================================================
+   RENTAL AND INVESTMENT
+   ========================================================= */
+
+.guide-three-column {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.guide-standard-card {
+  padding: 32px;
+  background: #FFFFFF;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(15,81,79,.05);
+}
+
+.guide-standard-card h3 {
+  color: var(--guide-green);
+  font-size: 21px;
+}
+
+.guide-standard-card p {
+  color: var(--guide-muted);
+}
+
+.guide-investment-note {
+  margin: 40px 0;
+  padding: 35px;
+  background: var(--guide-green);
+  border-radius: 10px;
+}
+
+.guide-investment-note h3 {
+  color: #FFFFFF;
+  font-size: 25px;
+}
+
+.guide-investment-note p {
+  color: rgba(255,255,255,.83);
+}
+
+
+/* =========================================================
+   OFFICIAL RESOURCE SECTION
+   ========================================================= */
+
+.guide-official {
+  background: var(--guide-green);
+}
+
+.guide-official .guide-section-heading h2 {
+  color: #FFFFFF;
+}
+
+.guide-official .guide-section-heading p {
+  color: rgba(255,255,255,.8);
+}
+
+.guide-official .guide-eyebrow {
+  color: var(--guide-gold);
+}
+
+.guide-official-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 17px;
+}
+
+.guide-official-card {
+  min-height: 260px;
+  padding: 25px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  background: #FFFFFF;
+  border-radius: 8px;
+}
+
+.guide-official-card > span {
+  margin-bottom: 18px;
+  color: #B28A42;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.guide-official-card h3 {
+  color: var(--guide-green);
+  font-size: 19px;
+}
+
+.guide-official-card p {
+  flex-grow: 1;
+  color: var(--guide-muted);
+  font-size: 13px;
+}
+
+.guide-official-card a {
+  color: var(--guide-green);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.guide-official-card a:hover {
+  color: #B28A42;
+}
+
+.guide-source-disclaimer {
+  max-width: 850px;
+  margin: 35px auto 0;
+  color: rgba(255,255,255,.7);
+  font-size: 12px;
+  text-align: center;
+}
+
+
+/* =========================================================
+   FAQ
+   ========================================================= */
+
+.guide-faq {
+  background: #FFFFFF;
+}
+
+.guide-faq-list {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.guide-faq-list details {
+  padding: 23px 5px;
+  border-bottom: 1px solid #E4EAE8;
+}
+
+.guide-faq-list summary {
+  position: relative;
+  padding-right: 35px;
+  color: var(--guide-green);
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+
+.guide-faq-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.guide-faq-list summary::after {
+  content: "+";
+  position: absolute;
+  right: 5px;
+  top: -5px;
+  color: var(--guide-gold);
+  font-size: 25px;
+}
+
+.guide-faq-list details[open] summary::after {
+  content: "−";
+}
+
+.guide-faq-list details p {
+  margin: 18px 0 0;
+  color: var(--guide-muted);
+  font-size: 15px;
+}
+
+.guide-faq-list details > a {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--guide-green);
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   LISTINGS CTA
+   ========================================================= */
+
+.guide-listings-cta {
+  position: relative;
+  padding: 95px 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(5,40,39,.94),
+      rgba(5,40,39,.7)
+    ),
+    url('../images/curacao-hero.jpg') center/cover;
+}
+
+.guide-listings-inner {
+  color: #FFFFFF;
+}
+
+.guide-listings-inner > div {
+  max-width: 750px;
+}
+
+.guide-listings-inner h2 {
+  color: #FFFFFF;
+  font-size: clamp(34px, 4vw, 49px);
+  line-height: 1.15;
+}
+
+.guide-listings-inner p {
+  color: rgba(255,255,255,.85);
+  margin-bottom: 28px;
+}
+
+
+/* =========================================================
+   BLOG CTA
+   ========================================================= */
+
+.guide-blog-section {
+  background: #FFFFFF;
+}
+
+.guide-blog-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.guide-blog-layout > div {
+  max-width: 680px;
+}
+
+.guide-blog-layout h2 {
+  color: var(--guide-green);
+  font-size: 34px;
+}
+
+.guide-blog-layout p {
+  color: var(--guide-muted);
+}
+
+
+/* =========================================================
+   CONTACT
+   ========================================================= */
+
+.guide-contact-section {
+  background: var(--guide-light);
+}
+
+.guide-contact-layout {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.guide-contact-information h2 {
+  color: var(--guide-green);
+  font-size: clamp(32px, 4vw, 44px);
+  line-height: 1.2;
+}
+
+.guide-contact-information > p {
+  color: var(--guide-muted);
+  margin-bottom: 35px;
+}
+
+.guide-contact-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 17px 0;
+  border-bottom: 1px solid #DDE5E3;
+}
+
+.guide-contact-detail span {
+  color: var(--guide-muted);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.guide-contact-detail a {
+  color: var(--guide-green);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.guide-form-card {
+  padding: 38px;
+  background: #FFFFFF;
+  border-radius: 12px;
+  box-shadow: 0 15px 45px rgba(15,81,79,.08);
+}
+
+.guide-form-card h3 {
+  color: var(--guide-green);
+  font-size: 25px;
+}
+
+.guide-form-card > p {
+  color: var(--guide-muted);
+  font-size: 14px;
+}
+
+.guide-form-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.guide-form-card label {
+  margin-top: 10px;
+  color: var(--guide-green);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.guide-form-card input,
+.guide-form-card select,
+.guide-form-card textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 13px 15px;
+
+  background: #FAFBFC;
+  border: 1px solid #DCE3E2;
+  border-radius: 6px;
+
+  color: var(--guide-text);
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.guide-form-card textarea {
+  min-height: 125px;
+  resize: vertical;
+}
+
+.guide-form-card input:focus,
+.guide-form-card select:focus,
+.guide-form-card textarea:focus {
+  outline: none;
+  border-color: var(--guide-gold);
+  background: #FFFFFF;
+}
+
+.guide-submit-btn {
+  width: 100%;
+  min-height: 52px;
+  margin-top: 15px;
+  padding: 14px;
+
+  background: var(--guide-gold);
+  color: var(--guide-green);
+
+  border: none;
+  border-radius: 6px;
+
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+.guide-submit-btn:hover {
+  background: var(--guide-green);
+  color: #FFFFFF;
+}
+
+.guide-form-note {
+  color: var(--guide-muted);
+  font-size: 11px;
+  margin-top: 12px;
+}
+
+
+/* =========================================================
+   FINAL CTA
+   ========================================================= */
+
+.guide-final-cta {
+  padding: 100px 20px;
+  background: var(--guide-green);
+  text-align: center;
+}
+
+.guide-final-cta .guide-container {
+  max-width: 850px;
+}
+
+.guide-final-cta h2 {
+  color: #FFFFFF;
+  font-size: clamp(34px, 5vw, 51px);
+  line-height: 1.15;
+}
+
+.guide-final-cta p {
+  max-width: 650px;
+  margin: 0 auto 30px;
+  color: rgba(255,255,255,.85);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+  .guide-topic-grid,
+  .guide-official-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .guide-process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .guide-cost-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .guide-due-diligence-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .guide-contact-layout {
+    gap: 40px;
+  }
+
+  .guide-three-column {
+    grid-template-columns: 1fr 1fr;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .guide-section-padding,
+  .guide-navigation {
+    padding: 70px 0;
+  }
+
+  .guide-hub-hero {
+    min-height: 650px;
+    height: auto;
+  }
+
+  .guide-hub-hero-content {
+    padding: 90px 0;
+  }
+
+  .guide-hub-hero h1 {
+    font-size: clamp(38px, 8vw, 56px);
+    letter-spacing: -1px;
+  }
+
+  .guide-hub-hero-content > p {
+    font-size: 16px;
+  }
+
+  .guide-intro-layout,
+  .guide-two-column,
+  .guide-contact-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .guide-calculator-callout {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px;
+  }
+
+  .guide-blog-layout {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .guide-three-column {
+    grid-template-columns: 1fr;
+  }
+
+  .guide-process-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .guide-official-card {
+    min-height: 240px;
+  }
+
+}
+
+@media (max-width: 520px) {
+
+  .guide-container {
+    width: 90%;
+  }
+
+  .guide-topic-grid,
+  .guide-official-grid,
+  .guide-cost-grid,
+  .guide-process-grid,
+  .guide-due-diligence-grid,
+  .guide-link-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .guide-hub-hero {
+    min-height: 610px;
+  }
+
+  .guide-hub-hero h1 {
+    font-size: 39px;
+  }
+
+  .guide-hero-actions {
+    flex-direction: column;
+  }
+
+  .guide-hero-actions .guide-btn {
+    width: 100%;
+  }
+
+  .guide-information-card,
+  .guide-form-card {
+    padding: 25px 20px;
+  }
+
+  .guide-calculator-callout {
+    padding: 25px 20px;
+  }
+
+  .guide-calculator-callout .guide-btn {
+    width: 100%;
+  }
+
+  .guide-official-card {
+    min-height: auto;
+  }
+
+  .guide-contact-information h2 {
+    font-size: 33px;
+  }
+
+  .guide-final-cta {
+    padding: 75px 20px;
+  }
+
+}
