@@ -13103,8 +13103,10 @@ body:has(.curacao-guide) {
 }
 
 
+
 /* =====================================================
-   BAI PE – RESOURCE HERO HEIGHT & IMAGE FIX
+   BAI PE – RESOURCE HERO
+   MORTGAGE & NOTARY PAGES
 ===================================================== */
 
 .bp-resource-hero {
@@ -13115,7 +13117,7 @@ body:has(.curacao-guide) {
     min-height: 520px !important;
     padding: 55px 0 !important;
     margin: 0 !important;
-    overflow: visible !important;
+    overflow: hidden !important;
     background: #F4F6FC !important;
     box-sizing: border-box !important;
 }
@@ -13153,6 +13155,7 @@ body:has(.curacao-guide) {
     color: #0F514F !important;
     font-size: clamp(36px, 4vw, 52px) !important;
     line-height: 1.15 !important;
+    overflow-wrap: break-word !important;
 }
 
 .bp-resource-hero-content p {
@@ -13178,11 +13181,16 @@ body:has(.curacao-guide) {
     height: 100% !important;
     object-fit: cover !important;
     object-position: center !important;
+    border-radius: 10px !important;
 }
 
-/* TABLET */
+
+/* =====================================================
+   TABLET
+===================================================== */
 
 @media (max-width: 900px) {
+
     .bp-resource-hero {
         min-height: 0 !important;
         padding: 50px 0 !important;
@@ -13193,146 +13201,14 @@ body:has(.curacao-guide) {
         min-height: 340px !important;
     }
 
+    .bp-resource-hero-content h1 {
+        font-size: clamp(32px, 4vw, 40px) !important;
+    }
+
     .bp-resource-hero-media {
         height: 340px !important;
         min-height: 340px !important;
     }
-}
-
-/* MOBILE */
-
-@media (max-width: 650px) {
-    .bp-resource-hero {
-        min-height: 0 !important;
-        padding: 40px 0 !important;
-    }
-
-    .bp-resource-hero .container {
-        padding: 0 20px !important;
-    }
-
-    .bp-resource-hero-grid {
-        grid-template-columns: 1fr !important;
-        gap: 28px !important;
-        min-height: 0 !important;
-    }
-
-    .bp-resource-hero-content {
-        max-width: 100% !important;
-    }
-
-    .bp-resource-hero-content h1 {
-        font-size: 36px !important;
-    }
-
-    .bp-resource-hero-media {
-        width: 100% !important;
-        height: auto !important;
-        min-height: 0 !important;
-        aspect-ratio: 16 / 10 !important;
-    }
-}
-
-
-/* =====================================================
-   BAI PE REAL ESTATE
-   RESOURCE HERO – MORTGAGE & NOTARY PAGES
-===================================================== */
-
-.bp-resource-hero {
-  width: 100%;
-  padding: 75px 0;
-  overflow: hidden;
-}
-
-.bp-resource-hero .container {
-  width: 100%;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding-left: 24px;
-  padding-right: 24px;
-  box-sizing: border-box;
-}
-
-.bp-resource-hero-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-  align-items: center;
-  gap: 50px;
-  width: 100%;
-}
-
-.bp-resource-hero-content {
-  min-width: 0;
-  width: 100%;
-}
-
-.bp-resource-eyebrow {
-  display: inline-block;
-  margin-bottom: 18px;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 1.8px;
-  line-height: 1.6;
-}
-
-.bp-resource-hero-content h1 {
-  font-size: clamp(32px, 4vw, 48px);
-  line-height: 1.15;
-  margin: 0 0 22px;
-  overflow-wrap: break-word;
-}
-
-.bp-resource-hero-content p {
-  font-size: 16px;
-  line-height: 1.8;
-  margin: 0 0 26px;
-  max-width: 620px;
-}
-
-.bp-resource-hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 14px;
-}
-
-.bp-resource-hero-media {
-  width: 100%;
-  min-width: 0;
-  overflow: hidden;
-  border-radius: 12px;
-}
-
-.bp-resource-hero-media img {
-  display: block;
-  width: 100%;
-  height: auto;
-  max-width: 100%;
-  object-fit: contain;
-  object-position: center;
-  border-radius: 12px;
-}
-
-
-/* =====================================================
-   TABLET
-===================================================== */
-
-@media (max-width: 900px) {
-
-  .bp-resource-hero {
-    padding: 55px 0;
-  }
-
-  .bp-resource-hero-grid {
-    gap: 30px;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
-  }
-
-  .bp-resource-hero-content h1 {
-    font-size: clamp(30px, 4vw, 38px);
-  }
 
 }
 
@@ -13341,78 +13217,83 @@ body:has(.curacao-guide) {
    MOBILE
 ===================================================== */
 
-@media (max-width: 768px) {
+@media (max-width: 650px) {
 
-  .bp-resource-hero {
-    padding: 38px 0 45px;
-  }
+    .bp-resource-hero {
+        min-height: 0 !important;
+        padding: 38px 0 35px !important;
+        overflow: hidden !important;
+    }
 
-  .bp-resource-hero .container {
-    padding-left: 20px;
-    padding-right: 20px;
-  }
+    .bp-resource-hero .container {
+        width: 100% !important;
+        padding: 0 20px !important;
+    }
 
-  .bp-resource-hero-grid {
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 28px;
-  }
+    .bp-resource-hero-grid {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 25px !important;
+        width: 100% !important;
+        min-height: 0 !important;
+    }
 
-  .bp-resource-hero-content {
-    width: 100%;
-    text-align: left;
-    order: 1;
-  }
+    .bp-resource-hero-content {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        order: 1 !important;
+    }
 
-  .bp-resource-eyebrow {
-    font-size: 10px;
-    letter-spacing: 1.3px;
-    margin-bottom: 13px;
-  }
+    .bp-resource-hero-content h1 {
+        font-size: clamp(29px, 8vw, 36px) !important;
+        line-height: 1.16 !important;
+        margin-bottom: 17px !important;
+    }
 
-  .bp-resource-hero-content h1 {
-    font-size: clamp(29px, 8vw, 36px);
-    line-height: 1.16;
-    margin-bottom: 17px;
-    max-width: 100%;
-  }
+    .bp-resource-hero-content p {
+        font-size: 15px !important;
+        line-height: 1.75 !important;
+        margin-bottom: 22px !important;
+    }
 
-  .bp-resource-hero-content p {
-    font-size: 15px;
-    line-height: 1.75;
-    margin-bottom: 22px;
-    max-width: 100%;
-  }
+    .bp-resource-hero-actions {
+        width: 100% !important;
+    }
 
-  .bp-resource-hero-actions {
-    width: 100%;
-  }
+    .bp-resource-hero-actions .btn {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: 100% !important;
+        min-height: 48px !important;
+        padding: 13px 18px !important;
+        box-sizing: border-box !important;
+        text-align: center !important;
+    }
 
-  .bp-resource-hero-actions .btn {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-    min-height: 48px;
-    box-sizing: border-box;
-    text-align: center;
-    padding: 13px 18px;
-  }
+    .bp-resource-hero-media {
+        order: 2 !important;
+        display: block !important;
+        position: relative !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        aspect-ratio: 16 / 10 !important;
+        overflow: hidden !important;
+        border-radius: 10px !important;
+        background: transparent !important;
+    }
 
-  .bp-resource-hero-media {
-    order: 2;
-    width: 100%;
-    margin: 0;
-    border-radius: 10px;
-  }
-
-  .bp-resource-hero-media img {
-    width: 100%;
-    height: auto;
-    object-fit: contain;
-    border-radius: 10px;
-  }
+    .bp-resource-hero-media img {
+        display: block !important;
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: contain !important;
+        object-position: center !important;
+        border-radius: 10px !important;
+    }
 
 }
 
@@ -13423,26 +13304,247 @@ body:has(.curacao-guide) {
 
 @media (max-width: 380px) {
 
-  .bp-resource-hero {
-    padding: 30px 0 38px;
-  }
+    .bp-resource-hero {
+        padding: 30px 0 !important;
+    }
 
-  .bp-resource-hero .container {
-    padding-left: 16px;
-    padding-right: 16px;
-  }
+    .bp-resource-hero .container {
+        padding: 0 16px !important;
+    }
 
-  .bp-resource-hero-grid {
-    gap: 23px;
-  }
+    .bp-resource-hero-grid {
+        gap: 21px !important;
+    }
 
-  .bp-resource-hero-content h1 {
-    font-size: 28px;
-  }
+    .bp-resource-hero-content h1 {
+        font-size: 28px !important;
+    }
 
-  .bp-resource-hero-content p {
-    font-size: 14px;
-  }
+    .bp-resource-hero-content p {
+        font-size: 14px !important;
+    }
 
 }
 
+
+/* =====================================================
+   BAI PE – RESOURCE HERO
+   MORTGAGE & NOTARY PAGES
+===================================================== */
+
+.bp-resource-hero {
+    display: block !important;
+    position: relative !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 520px !important;
+    padding: 55px 0 !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+    background: #F4F6FC !important;
+    box-sizing: border-box !important;
+}
+
+.bp-resource-hero .container {
+    width: 100% !important;
+    max-width: 1200px !important;
+    height: auto !important;
+    margin: 0 auto !important;
+    padding: 0 25px !important;
+    box-sizing: border-box !important;
+}
+
+.bp-resource-hero-grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+    align-items: center !important;
+    gap: 45px !important;
+    width: 100% !important;
+    min-height: 390px !important;
+    height: auto !important;
+}
+
+.bp-resource-hero-content {
+    display: block !important;
+    position: relative !important;
+    width: 100% !important;
+    max-width: 560px !important;
+    height: auto !important;
+    min-width: 0 !important;
+}
+
+.bp-resource-hero-content h1 {
+    margin: 0 0 22px !important;
+    color: #0F514F !important;
+    font-size: clamp(36px, 4vw, 52px) !important;
+    line-height: 1.15 !important;
+    overflow-wrap: break-word !important;
+}
+
+.bp-resource-hero-content p {
+    margin: 0 0 25px !important;
+    font-size: 16px !important;
+    line-height: 1.8 !important;
+}
+
+.bp-resource-hero-media {
+    display: block !important;
+    position: relative !important;
+    width: 100% !important;
+    height: 390px !important;
+    min-height: 390px !important;
+    overflow: hidden !important;
+    border-radius: 10px !important;
+    background: #E5EBE9 !important;
+}
+
+.bp-resource-hero-media img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    border-radius: 10px !important;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .bp-resource-hero {
+        min-height: 0 !important;
+        padding: 50px 0 !important;
+    }
+
+    .bp-resource-hero-grid {
+        gap: 25px !important;
+        min-height: 340px !important;
+    }
+
+    .bp-resource-hero-content h1 {
+        font-size: clamp(32px, 4vw, 40px) !important;
+    }
+
+    .bp-resource-hero-media {
+        height: 340px !important;
+        min-height: 340px !important;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 650px) {
+
+    .bp-resource-hero {
+        min-height: 0 !important;
+        padding: 38px 0 35px !important;
+        overflow: hidden !important;
+    }
+
+    .bp-resource-hero .container {
+        width: 100% !important;
+        padding: 0 20px !important;
+    }
+
+    .bp-resource-hero-grid {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 25px !important;
+        width: 100% !important;
+        min-height: 0 !important;
+    }
+
+    .bp-resource-hero-content {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        order: 1 !important;
+    }
+
+    .bp-resource-hero-content h1 {
+        font-size: clamp(29px, 8vw, 36px) !important;
+        line-height: 1.16 !important;
+        margin-bottom: 17px !important;
+    }
+
+    .bp-resource-hero-content p {
+        font-size: 15px !important;
+        line-height: 1.75 !important;
+        margin-bottom: 22px !important;
+    }
+
+    .bp-resource-hero-actions {
+        width: 100% !important;
+    }
+
+    .bp-resource-hero-actions .btn {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: 100% !important;
+        min-height: 48px !important;
+        padding: 13px 18px !important;
+        box-sizing: border-box !important;
+        text-align: center !important;
+    }
+
+    .bp-resource-hero-media {
+        order: 2 !important;
+        display: block !important;
+        position: relative !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        aspect-ratio: 16 / 10 !important;
+        overflow: hidden !important;
+        border-radius: 10px !important;
+        background: transparent !important;
+    }
+
+    .bp-resource-hero-media img {
+        display: block !important;
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: contain !important;
+        object-position: center !important;
+        border-radius: 10px !important;
+    }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE PHONES
+===================================================== */
+
+@media (max-width: 380px) {
+
+    .bp-resource-hero {
+        padding: 30px 0 !important;
+    }
+
+    .bp-resource-hero .container {
+        padding: 0 16px !important;
+    }
+
+    .bp-resource-hero-grid {
+        gap: 21px !important;
+    }
+
+    .bp-resource-hero-content h1 {
+        font-size: 28px !important;
+    }
+
+    .bp-resource-hero-content p {
+        font-size: 14px !important;
+    }
+
+}
