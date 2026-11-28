@@ -12811,3 +12811,293 @@ body:has(.curacao-guide) {
 .guide-page-footer a:hover {
   text-decoration: underline;
 }
+
+
+/* =========================================================
+   BAI PE REAL ESTATE
+   RESOURCE PAGES
+   mortgage-banks.html & notaries.html
+   Add to the bottom of assets/css/style.css
+========================================================= */
+
+.bp-resource-hero {
+  position: relative;
+  padding: 100px 0 90px;
+  background: #F4F6FC;
+  overflow: hidden;
+}
+
+.bp-resource-hero .container {
+  position: relative;
+  z-index: 1;
+}
+
+.bp-resource-eyebrow {
+  display: block;
+  margin-bottom: 18px;
+  color: #D8AE5E;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.bp-resource-hero h1 {
+  max-width: 850px;
+  margin-bottom: 22px;
+  color: #0F514F;
+  font-size: clamp(2.4rem, 5vw, 4.2rem);
+  line-height: 1.12;
+}
+
+.bp-resource-hero p {
+  max-width: 760px;
+  margin-bottom: 0;
+  color: #555;
+  font-size: 1.08rem;
+  line-height: 1.8;
+}
+
+.bp-resource-section {
+  padding: 80px 0;
+  background: #fff;
+}
+
+.bp-resource-section.bp-resource-alt {
+  background: #F4F6FC;
+}
+
+.bp-resource-heading {
+  max-width: 760px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.bp-resource-heading .eyebrow {
+  display: block;
+  margin-bottom: 14px;
+  color: #D8AE5E;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.bp-resource-heading h2 {
+  margin-bottom: 16px;
+  color: #0F514F;
+  font-size: clamp(1.8rem, 4vw, 2.7rem);
+  line-height: 1.2;
+}
+
+.bp-resource-heading p {
+  max-width: 700px;
+  margin: 0 auto;
+  color: #555;
+  line-height: 1.8;
+}
+
+.bp-resource-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.bp-resource-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 30px;
+  background: #fff;
+  border: 1px solid #E4E9E8;
+  border-radius: 10px;
+  box-shadow: 0 8px 28px rgba(15, 81, 79, 0.06);
+}
+
+.bp-resource-card h3 {
+  margin: 12px 0;
+  color: #0F514F;
+  font-size: 1.35rem;
+  line-height: 1.35;
+}
+
+.bp-resource-card p {
+  margin-bottom: 20px;
+  color: #555;
+  font-size: 0.96rem;
+  line-height: 1.75;
+}
+
+.bp-resource-tag {
+  display: inline-block;
+  padding: 5px 11px;
+  background: #F4F6FC;
+  border-radius: 30px;
+  color: #0F514F;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+.bp-resource-link {
+  display: inline-block;
+  margin-top: auto;
+  color: #0F514F;
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.bp-resource-link:hover {
+  color: #D8AE5E;
+}
+
+.bp-resource-note {
+  margin-top: 35px;
+  padding: 25px 28px;
+  background: #F4F6FC;
+  border-left: 4px solid #D8AE5E;
+  border-radius: 5px;
+}
+
+.bp-resource-note h3 {
+  margin-bottom: 10px;
+  color: #0F514F;
+  font-size: 1.1rem;
+}
+
+.bp-resource-note p {
+  margin-bottom: 0;
+  color: #555;
+  font-size: 0.94rem;
+  line-height: 1.8;
+}
+
+.bp-resource-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.bp-resource-step {
+  padding: 26px;
+  background: #fff;
+  border: 1px solid #E4E9E8;
+  border-radius: 8px;
+}
+
+.bp-resource-step-number {
+  display: block;
+  margin-bottom: 12px;
+  color: #D8AE5E;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.bp-resource-step h3 {
+  margin-bottom: 10px;
+  color: #0F514F;
+  font-size: 1.15rem;
+}
+
+.bp-resource-step p {
+  margin-bottom: 0;
+  color: #555;
+  font-size: 0.93rem;
+  line-height: 1.75;
+}
+
+.bp-resource-list {
+  max-width: 850px;
+  margin: 25px auto 0;
+  padding-left: 22px;
+  color: #444;
+}
+
+.bp-resource-list li {
+  margin-bottom: 12px;
+  line-height: 1.7;
+}
+
+.bp-resource-cta {
+  padding: 65px 0;
+  background: #0F514F;
+  text-align: center;
+}
+
+.bp-resource-cta h2 {
+  margin-bottom: 14px;
+  color: #fff;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+
+.bp-resource-cta p {
+  max-width: 650px;
+  margin: 0 auto 25px;
+  color: rgba(255,255,255,0.85);
+  line-height: 1.8;
+}
+
+.bp-resource-cta .btn {
+  display: inline-block;
+}
+
+.bp-resource-sources {
+  margin-top: 25px;
+}
+
+.bp-resource-sources a {
+  display: inline-block;
+  margin: 5px 12px 5px 0;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.bp-resource-disclaimer {
+  max-width: 850px;
+  margin: 25px auto 0;
+  color: #666;
+  font-size: 0.85rem;
+  line-height: 1.7;
+  text-align: center;
+}
+
+@media screen and (max-width: 768px) {
+  .bp-resource-hero {
+    padding: 70px 0 65px;
+  }
+
+  .bp-resource-section {
+    padding: 60px 0;
+  }
+
+  .bp-resource-grid,
+  .bp-resource-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .bp-resource-card {
+    padding: 24px;
+  }
+
+  .bp-resource-heading {
+    margin-bottom: 32px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .bp-resource-hero {
+    padding: 55px 0;
+  }
+
+  .bp-resource-card {
+    padding: 21px;
+  }
+
+  .bp-resource-note {
+    padding: 20px;
+  }
+}
