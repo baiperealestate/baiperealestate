@@ -13327,32 +13327,42 @@ body:has(.curacao-guide) {
 }
 
 
+
 /* =====================================================
    BAI PE – RESOURCE HERO
-   DESKTOP + MOBILE FIX
+   DESKTOP / TABLET / MOBILE
+   Shared by:
+   - mortgage-banks.html
+   - notaries.html
 ===================================================== */
 
 .bp-resource-hero {
     display: block !important;
     position: relative !important;
     width: 100% !important;
-    min-height: 520px !important;
-    padding: 55px 0 !important;
+    height: auto !important;
+    min-height: 0 !important;
     margin: 0 !important;
-    overflow: hidden !important;
+    padding: 55px 0 !important;
+    overflow: visible !important;
     background: #F4F6FC !important;
     box-sizing: border-box !important;
 }
 
+.bp-resource-hero,
+.bp-resource-hero * {
+    box-sizing: border-box !important;
+}
+
 .bp-resource-hero .container {
+    display: block !important;
     width: 100% !important;
     max-width: 1200px !important;
     margin: 0 auto !important;
     padding: 0 25px !important;
-    box-sizing: border-box !important;
 }
 
-/* DESKTOP: TEXT LEFT, IMAGE RIGHT */
+/* ================= DESKTOP LAYOUT ================= */
 
 .bp-resource-hero-grid {
     display: grid !important;
@@ -13360,17 +13370,35 @@ body:has(.curacao-guide) {
     align-items: center !important;
     gap: 45px !important;
     width: 100% !important;
+    height: auto !important;
     min-height: 390px !important;
 }
 
 .bp-resource-hero-content {
     display: block !important;
+    position: relative !important;
     width: 100% !important;
     max-width: 560px !important;
     min-width: 0 !important;
+    height: auto !important;
+    overflow: visible !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.bp-resource-hero-content .bp-resource-eyebrow {
+    display: block !important;
+    margin-bottom: 22px !important;
+    color: #D9A441 !important;
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    letter-spacing: 2px !important;
 }
 
 .bp-resource-hero-content h1 {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
     margin: 0 0 22px !important;
     color: #0F514F !important;
     font-size: clamp(36px, 4vw, 52px) !important;
@@ -13379,12 +13407,31 @@ body:has(.curacao-guide) {
 }
 
 .bp-resource-hero-content p {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
     margin: 0 0 25px !important;
+    color: #444 !important;
     font-size: 16px !important;
     line-height: 1.8 !important;
 }
 
+.bp-resource-hero-actions {
+    display: block !important;
+    width: 100% !important;
+}
+
+.bp-resource-hero-actions .btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 50px !important;
+    padding: 14px 26px !important;
+    text-align: center !important;
+}
+
 .bp-resource-hero-media {
+    display: block !important;
     position: relative !important;
     width: 100% !important;
     height: 390px !important;
@@ -13398,18 +13445,18 @@ body:has(.curacao-guide) {
     display: block !important;
     width: 100% !important;
     height: 100% !important;
+    max-width: none !important;
     object-fit: cover !important;
     object-position: center !important;
     border-radius: 10px !important;
 }
 
 
-/* TABLET */
+/* ================= TABLET ================= */
 
 @media (max-width: 900px) {
 
     .bp-resource-hero {
-        min-height: 0 !important;
         padding: 45px 0 !important;
     }
 
@@ -13430,47 +13477,88 @@ body:has(.curacao-guide) {
 }
 
 
-/* MOBILE: TEXT FIRST, IMAGE BELOW */
+/* ================= MOBILE ================= */
 
 @media (max-width: 650px) {
 
     .bp-resource-hero {
+        display: block !important;
+        width: 100% !important;
+        height: auto !important;
         min-height: 0 !important;
         padding: 38px 0 !important;
+        overflow: visible !important;
     }
 
     .bp-resource-hero .container {
+        width: 100% !important;
+        max-width: 100% !important;
         padding: 0 20px !important;
+        margin: 0 auto !important;
     }
 
     .bp-resource-hero-grid {
         display: flex !important;
         flex-direction: column !important;
         align-items: stretch !important;
+        justify-content: flex-start !important;
         gap: 25px !important;
+        width: 100% !important;
+        height: auto !important;
         min-height: 0 !important;
     }
 
+    /* TEXT CONTENT */
+
     .bp-resource-hero-content {
+        display: block !important;
+        position: relative !important;
+        order: 1 !important;
         width: 100% !important;
         max-width: 100% !important;
-        order: 1 !important;
+        min-width: 0 !important;
+        height: auto !important;
+        overflow: visible !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+    }
+
+    .bp-resource-hero-content .bp-resource-eyebrow {
+        display: block !important;
+        margin-bottom: 18px !important;
+        font-size: 12px !important;
+        letter-spacing: 1.7px !important;
     }
 
     .bp-resource-hero-content h1 {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 0 17px !important;
         font-size: clamp(29px, 8vw, 36px) !important;
         line-height: 1.16 !important;
-        margin-bottom: 17px !important;
+        color: #0F514F !important;
+        visibility: visible !important;
+        opacity: 1 !important;
     }
 
     .bp-resource-hero-content p {
+        display: block !important;
+        width: 100% !important;
+        margin: 0 0 22px !important;
         font-size: 15px !important;
         line-height: 1.75 !important;
-        margin-bottom: 22px !important;
+        color: #444 !important;
+        visibility: visible !important;
+        opacity: 1 !important;
     }
 
+    /* BUTTON */
+
     .bp-resource-hero-actions {
+        display: block !important;
         width: 100% !important;
+        margin: 0 !important;
     }
 
     .bp-resource-hero-actions .btn {
@@ -13478,32 +13566,41 @@ body:has(.curacao-guide) {
         align-items: center !important;
         justify-content: center !important;
         width: 100% !important;
-        min-height: 48px !important;
+        min-height: 50px !important;
         padding: 13px 18px !important;
-        box-sizing: border-box !important;
         text-align: center !important;
+        white-space: normal !important;
     }
 
+    /* IMAGE BELOW TEXT */
+
     .bp-resource-hero-media {
+        display: block !important;
+        position: relative !important;
         order: 2 !important;
         width: 100% !important;
         height: auto !important;
         min-height: 0 !important;
         aspect-ratio: 16 / 10 !important;
-        background: transparent !important;
+        overflow: hidden !important;
+        border-radius: 10px !important;
+        background: #E5EBE9 !important;
     }
 
     .bp-resource-hero-media img {
+        display: block !important;
         width: 100% !important;
         height: 100% !important;
-        object-fit: contain !important;
+        max-width: 100% !important;
+        object-fit: cover !important;
         object-position: center !important;
+        border-radius: 10px !important;
     }
 
 }
 
 
-/* SMALL PHONES */
+/* ================= SMALL PHONES ================= */
 
 @media (max-width: 380px) {
 
@@ -13517,10 +13614,12 @@ body:has(.curacao-guide) {
 
     .bp-resource-hero-content h1 {
         font-size: 28px !important;
+        line-height: 1.18 !important;
     }
 
     .bp-resource-hero-content p {
         font-size: 14px !important;
+        line-height: 1.7 !important;
     }
 
 }
