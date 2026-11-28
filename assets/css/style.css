@@ -11461,10 +11461,18 @@ body {
   --guide-muted: #697574;
 
   width: 100%;
-  overflow: hidden;
+  min-height: 0;
+  overflow: visible;
   background: var(--guide-light);
 }
 
+.curacao-guide > section {
+  display: block;
+  visibility: visible;
+  height: auto;
+  opacity: 1;
+}
+   
 .curacao-guide * {
   box-sizing: border-box;
 }
