@@ -13103,135 +13103,162 @@ body:has(.curacao-guide) {
 }
 
 
+
 /* =====================================================
-   BAI PE REAL ESTATE – RESOURCE PAGE HERO
-   Used by mortgage-banks.html and notaries.html
+   BAI PE – FIXED RESOURCE HERO
+   Mortgage Banks & Notaries Pages
 ===================================================== */
 
-.bp-resource-hero {
-    width: 100%;
-    padding: 65px 0;
-    background: #F4F6FC;
-    overflow: hidden;
+.bp-resource-hero,
+.bp-resource-hero * {
+    box-sizing: border-box;
 }
 
-.bp-resource-hero .container {
-    width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding-left: 25px;
-    padding-right: 25px;
-    box-sizing: border-box;
+.bp-resource-hero {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 65px 0 !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+    background: #F4F6FC !important;
+}
+
+.bp-resource-hero > .container {
+    display: block !important;
+    width: 100% !important;
+    max-width: 1200px !important;
+    height: auto !important;
+    margin: 0 auto !important;
+    padding: 0 25px !important;
 }
 
 .bp-resource-hero-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    align-items: center;
-    gap: 55px;
-    width: 100%;
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+    align-items: center !important;
+    gap: 45px !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
 }
 
 .bp-resource-hero-content {
-    width: 100%;
-    max-width: 560px;
-    min-width: 0;
-}
-
-.bp-resource-eyebrow {
-    display: inline-block;
-    margin-bottom: 18px;
-    color: #B58A3D;
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 2px;
-    line-height: 1.5;
-    text-transform: uppercase;
+    display: block !important;
+    width: 100% !important;
+    max-width: 560px !important;
+    min-width: 0 !important;
+    height: auto !important;
+    margin: 0 !important;
 }
 
 .bp-resource-hero-content h1 {
-    margin: 0 0 22px;
-    color: #0F514F;
-    font-size: clamp(36px, 4vw, 54px);
-    font-weight: 700;
-    line-height: 1.12;
-    letter-spacing: -1.2px;
-    overflow-wrap: break-word;
+    width: 100% !important;
+    max-width: 560px !important;
+    margin: 0 0 22px !important;
+    color: #0F514F !important;
+    font-size: clamp(34px, 4vw, 52px) !important;
+    line-height: 1.15 !important;
+    font-weight: 700 !important;
+    letter-spacing: -1px !important;
+}
+
+.bp-resource-eyebrow {
+    display: inline-block !important;
+    margin: 0 0 18px !important;
+    color: #B58A3D !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    letter-spacing: 2px !important;
+    line-height: 1.5 !important;
 }
 
 .bp-resource-hero-content p {
-    max-width: 540px;
-    margin: 0 0 28px;
-    color: #555;
-    font-size: 16px;
-    line-height: 1.8;
+    width: 100% !important;
+    max-width: 540px !important;
+    margin: 0 0 25px !important;
+    color: #555 !important;
+    font-size: 16px !important;
+    line-height: 1.8 !important;
 }
 
 .bp-resource-hero-actions {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 15px;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 15px !important;
+    margin: 0 !important;
 }
 
 .bp-resource-hero-actions .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 48px;
-    padding: 12px 25px;
-    box-sizing: border-box;
-    text-decoration: none;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: auto !important;
+    min-height: 48px !important;
+    margin: 0 !important;
+    padding: 12px 24px !important;
 }
 
-/* HERO IMAGE */
+/* IMAGE FRAME */
 
 .bp-resource-hero-media {
-    position: relative;
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    min-width: 0;
-    overflow: hidden;
-    border-radius: 10px;
-    background: #E5EBE9;
-    box-shadow: 0 15px 40px rgba(15, 81, 79, 0.12);
+    display: block !important;
+    position: relative !important;
+    width: 100% !important;
+    height: auto !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    aspect-ratio: 4 / 3 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    border-radius: 10px !important;
+    background: #E5EBE9 !important;
+    box-shadow: 0 15px 40px rgba(15, 81, 79, 0.12) !important;
 }
 
 .bp-resource-hero-media img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    object-fit: cover !important;
+    object-position: center !important;
 }
 
 .bp-resource-hero-media::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 5px;
-    background: #D8AE5E;
+    content: "" !important;
+    position: absolute !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 5px !important;
+    background: #D8AE5E !important;
 }
 
 /* TABLET */
 
 @media (max-width: 900px) {
     .bp-resource-hero {
-        padding: 55px 0;
+        padding: 50px 0 !important;
     }
 
     .bp-resource-hero-grid {
-        gap: 30px;
+        gap: 25px !important;
     }
 
     .bp-resource-hero-content h1 {
-        font-size: clamp(32px, 4vw, 42px);
+        font-size: 36px !important;
     }
 
-    .bp-resource-hero-content p {
-        font-size: 15px;
+    .bp-resource-hero-media {
+        aspect-ratio: 4 / 3 !important;
     }
 }
 
@@ -13239,36 +13266,35 @@ body:has(.curacao-guide) {
 
 @media (max-width: 650px) {
     .bp-resource-hero {
-        padding: 42px 0 48px;
+        padding: 40px 0 !important;
     }
 
-    .bp-resource-hero .container {
-        padding-left: 20px;
-        padding-right: 20px;
+    .bp-resource-hero > .container {
+        padding: 0 20px !important;
     }
 
     .bp-resource-hero-grid {
-        grid-template-columns: 1fr;
-        gap: 28px;
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 28px !important;
     }
 
     .bp-resource-hero-content {
-        max-width: 100%;
+        max-width: 100% !important;
     }
 
     .bp-resource-hero-content h1 {
-        font-size: clamp(32px, 8vw, 40px);
-        line-height: 1.15;
-        letter-spacing: -0.7px;
+        max-width: 100% !important;
+        font-size: 36px !important;
+        line-height: 1.15 !important;
     }
 
     .bp-resource-hero-content p {
-        font-size: 15px;
-        line-height: 1.7;
+        font-size: 15px !important;
+        line-height: 1.7 !important;
     }
 
     .bp-resource-hero-media {
-        aspect-ratio: 16 / 10;
-        width: 100%;
+        width: 100% !important;
+        aspect-ratio: 16 / 10 !important;
     }
 }
