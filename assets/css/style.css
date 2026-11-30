@@ -13797,3 +13797,153 @@ body:has(.curacao-guide) {
   }
 
 }
+
+
+/* =====================================================
+   BAI PE – SHARED NEWSLETTER MODAL
+===================================================== */
+
+.bp-newsletter-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.68);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.bp-newsletter-overlay.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+body.newsletter-modal-open {
+  overflow: hidden;
+}
+
+.bp-newsletter-dialog {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 45px 40px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+  transform: translateY(20px);
+  transition: transform 0.3s ease;
+}
+
+.bp-newsletter-overlay.is-open .bp-newsletter-dialog {
+  transform: translateY(0);
+}
+
+.bp-newsletter-close {
+  position: absolute;
+  top: 14px;
+  right: 18px;
+  border: none;
+  background: transparent;
+  color: #333333;
+  font-size: 32px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.bp-newsletter-eyebrow {
+  display: block;
+  margin-bottom: 12px;
+  color: #0F514F;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.bp-newsletter-content h2 {
+  margin-bottom: 14px;
+  color: #0F514F;
+  font-size: 28px;
+}
+
+.bp-newsletter-description {
+  margin-bottom: 25px;
+  color: #555555;
+  line-height: 1.7;
+}
+
+.bp-newsletter-dialog .newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.bp-newsletter-dialog .newsletter-form input[type="email"],
+.bp-newsletter-dialog .newsletter-form input[type="text"] {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  border: 1px solid #dddddd;
+  border-radius: 5px;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.bp-newsletter-dialog .newsletter-form input:focus {
+  outline: none;
+  border-color: #0F514F;
+}
+
+.bp-newsletter-dialog .gdpr-box {
+  margin: 5px 0;
+  color: #444444;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.bp-newsletter-dialog .gdpr-box label {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  cursor: pointer;
+}
+
+.bp-newsletter-dialog .gdpr-box input[type="checkbox"] {
+  margin-top: 4px;
+  flex-shrink: 0;
+}
+
+.bp-newsletter-dialog .gdpr-text {
+  margin-top: 8px;
+  color: #777777;
+  font-size: 12px;
+}
+
+.bp-newsletter-dialog .newsletter-form button {
+  width: 100%;
+  margin-top: 5px;
+}
+
+.bp-newsletter-dialog .mc-legal {
+  margin-top: 18px;
+  color: #888888;
+  font-size: 11px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+
+  .bp-newsletter-dialog {
+    padding: 40px 22px 28px;
+  }
+
+  .bp-newsletter-content h2 {
+    font-size: 24px;
+  }
+
+}
