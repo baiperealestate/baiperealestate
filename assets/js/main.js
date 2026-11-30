@@ -762,228 +762,46 @@ initGallery(property.images);
     });
   }
 
-   /* =====================================================
-     SHARED NEWSLETTER MODAL – ENGLISH & DUTCH
+  /* =====================================================
+     NEWSLETTER
   ===================================================== */
 
-  const isDutchNewsletter = getCurrentLang() === "nl";
+  const newsletterForm =
+    document.getElementById("newsletterForm");
 
-  const newsletterText = isDutchNewsletter
-    ? {
-        title: "Blijf op de hoogte",
-        description: "Ontvang regelmatig vastgoedinzichten, nuttige informatie en updates van Bai Pe Real Estate.",
-        email: "E-mailadres",
-        firstName: "Voornaam (optioneel)",
-        consent: "Ik ga akkoord met het ontvangen van e-mailupdates van Bai Pe Real Estate.",
-        privacy: "U kunt zich op elk moment uitschrijven. Bekijk ons privacybeleid voor meer informatie.",
-        submit: "Aanmelding bevestigen",
-        legal: "We gebruiken Mailchimp als ons e-mailmarketingplatform.",
-        close: "Sluiten"
-      }
-    : {
-        title: "Stay Informed",
-        description: "Receive occasional property market insights, useful information and updates from Bai Pe Real Estate.",
-        email: "Email address",
-        firstName: "First name (optional)",
-        consent: "I agree to receive email updates from Bai Pe Real Estate.",
-        privacy: "You can unsubscribe at any time. View our Privacy Policy for details.",
-        submit: "Confirm Subscription",
-        legal: "We use Mailchimp as our marketing platform.",
-        close: "Close"
-      };
+  const openNewsletter =
+    document.getElementById("openNewsletter");
 
-  /* CREATE NEWSLETTER MODAL */
+  const openNewsletterBlog =
+    document.getElementById("openNewsletterBlog");
 
-  const newsletterModal = document.createElement("div");
+  function openNewsletterForm() {
 
-  newsletterModal.id = "bpNewsletterModal";
-  newsletterModal.className = "bp-newsletter-overlay";
-  newsletterModal.setAttribute("aria-hidden", "true");
+    if (!newsletterForm) return;
 
-  newsletterModal.innerHTML = `
-    <div
-      class="bp-newsletter-dialog"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="bpNewsletterTitle"
-    >
+    newsletterForm.style.display = "block";
 
-      <button
-        type="button"
-        class="bp-newsletter-close"
-        aria-label="${newsletterText.close}"
-      >
-        &times;
-      </button>
-
-      <div class="bp-newsletter-content">
-
-        <span class="bp-newsletter-eyebrow">
-          BAI PE REAL ESTATE
-        </span>
-
-        <h2 id="bpNewsletterTitle">
-          ${newsletterText.title}
-        </h2>
-
-        <p class="bp-newsletter-description">
-          ${newsletterText.description}
-        </p>
-
-        <form
-          action="https://baiperealestate.us19.list-manage.com/subscribe/post?u=6f30d6cd938064ee5c4a3cfaf&amp;id=7745c6181d&amp;f_id=0087c2e1f0"
-          method="post"
-          target="_blank"
-          class="newsletter-form"
-        >
-
-          <input
-            type="email"
-            name="EMAIL"
-            placeholder="${newsletterText.email}"
-            aria-label="${newsletterText.email}"
-            required
-          >
-
-          <input
-            type="text"
-            name="FNAME"
-            placeholder="${newsletterText.firstName}"
-            aria-label="${newsletterText.firstName}"
-          >
-
-          <div class="gdpr-box">
-
-            <label>
-              <input
-                type="checkbox"
-                name="gdpr[16]"
-                required
-              >
-
-              ${newsletterText.consent}
-            </label>
-
-            <p class="gdpr-text">
-              ${newsletterText.privacy}
-            </p>
-
-          </div>
-
-          <div
-            aria-hidden="true"
-            style="position:absolute; left:-5000px;"
-          >
-            <input
-              type="text"
-              name="b_6f30d6cd938064ee5c4a3cfaf_7745c6181d"
-              tabindex="-1"
-              autocomplete="off"
-            >
-          </div>
-
-          <button type="submit" class="btn">
-            ${newsletterText.submit}
-          </button>
-
-        </form>
-
-        <p class="mc-legal">
-          ${newsletterText.legal}
-        </p>
-
-      </div>
-
-    </div>
-  `;
-
-  document.body.appendChild(newsletterModal);
-
-  const newsletterClose =
-    newsletterModal.querySelector(".bp-newsletter-close");
-
-  let previousNewsletterFocus = null;
-
-  /* OPEN NEWSLETTER */
-
-  function openNewsletterForm(event) {
-
-    if (event) {
-      event.preventDefault();
-    }
-
-    previousNewsletterFocus = document.activeElement;
-
-    newsletterModal.classList.add("is-open");
-    newsletterModal.setAttribute("aria-hidden", "false");
-
-    document.body.classList.add("newsletter-modal-open");
-
-    const emailInput =
-      newsletterModal.querySelector('input[name="EMAIL"]');
-
-    if (emailInput) {
-      emailInput.focus();
-    }
+    newsletterForm.scrollIntoView({
+      behavior: "smooth"
+    });
   }
 
-  /* CLOSE NEWSLETTER */
+  if (openNewsletter) {
 
-  function closeNewsletterForm() {
-
-    newsletterModal.classList.remove("is-open");
-    newsletterModal.setAttribute("aria-hidden", "true");
-
-    document.body.classList.remove("newsletter-modal-open");
-
-    if (previousNewsletterFocus) {
-      previousNewsletterFocus.focus();
-    }
-  }
-
-  if (newsletterClose) {
-    newsletterClose.addEventListener(
-      "click",
-      closeNewsletterForm
-    );
-  }
-
-  /* CLOSE WHEN CLICKING OUTSIDE */
-
-  newsletterModal.addEventListener("click", event => {
-
-    if (event.target === newsletterModal) {
-      closeNewsletterForm();
-    }
-
-  });
-
-  /* CLOSE WITH ESCAPE KEY */
-
-  document.addEventListener("keydown", event => {
-
-    if (
-      event.key === "Escape" &&
-      newsletterModal.classList.contains("is-open")
-    ) {
-      closeNewsletterForm();
-    }
-
-  });
-
-  /* CONNECT ALL NEWSLETTER BUTTONS */
-
-  document.querySelectorAll(
-    "#openNewsletter, #openNewsletterBlog, .bp-newsletter-open"
-  ).forEach(button => {
-
-    button.addEventListener(
+    openNewsletter.addEventListener(
       "click",
       openNewsletterForm
     );
+  }
 
-  });
+  if (openNewsletterBlog) {
 
+    openNewsletterBlog.addEventListener(
+      "click",
+      openNewsletterForm
+    );
+  }
+});
 
 /* =====================================================
    JOURNEY SECTION
