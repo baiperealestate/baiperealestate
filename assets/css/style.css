@@ -14033,3 +14033,56 @@ body.newsletter-modal-open {
     font-size: 13px;
   }
 }
+
+/* BUSINESS HOURS - FOOTER */
+.bp-footer-hours h3 {
+  margin: 0 0 18px;
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.bp-hours-schedule {
+  width: 100%;
+}
+
+.bp-hours-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+.bp-hours-row span:last-child {
+  color: #ffffff;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.bp-hours-closed {
+  border-bottom: none;
+}
+
+.bp-hours-closed span:last-child {
+  color: #D8AE5E;
+  font-weight: 600;
+}
+
+.bp-hours-note {
+  margin-top: 14px;
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .bp-footer-hours {
+    width: 100%;
+  }
+}
