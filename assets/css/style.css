@@ -14000,3 +14000,109 @@ body.newsletter-modal-open {
     width: 100%;
   }
 }
+
+
+/* =========================================
+   CONTACT OPTIONS - HEADING LAYOUT FIX
+========================================= */
+
+.contact-options .section-heading {
+    display: grid;
+    grid-template-columns: 150px minmax(300px, 1fr) minmax(350px, 1.25fr);
+    align-items: center;
+    gap: 30px;
+
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto 45px;
+}
+
+.contact-options .section-heading .eyebrow {
+    display: block;
+    text-align: center;
+    white-space: normal;
+    line-height: 1.5;
+}
+
+.contact-options .section-heading h2 {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    text-align: center;
+
+    font-size: clamp(28px, 3vw, 36px);
+    line-height: 1.2;
+    font-weight: 700;
+
+    overflow-wrap: normal;
+    word-break: normal;
+}
+
+.contact-options .section-heading p {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    text-align: center;
+
+    font-size: 15px;
+    line-height: 1.8;
+    color: #626873;
+}
+
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .contact-options .section-heading {
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+    }
+
+    .contact-options .section-heading .eyebrow {
+        grid-column: 1 / -1;
+    }
+
+    .contact-options .section-heading h2,
+    .contact-options .section-heading p {
+        grid-column: 1 / -1;
+    }
+
+    .contact-options .section-heading h2 {
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .contact-options .section-heading p {
+        max-width: 650px;
+        margin: 0 auto;
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .contact-options .section-heading {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 14px;
+
+        padding: 0 15px;
+        margin-bottom: 30px;
+    }
+
+    .contact-options .section-heading h2 {
+        font-size: 29px;
+        line-height: 1.25;
+        text-align: center;
+    }
+
+    .contact-options .section-heading p {
+        font-size: 14px;
+        line-height: 1.7;
+        text-align: center;
+    }
+}
