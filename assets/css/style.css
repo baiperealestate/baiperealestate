@@ -14112,12 +14112,15 @@ body.newsletter-modal-open {
    BAI PE REAL ESTATE — SOCIAL HERO
 ===================================================== */
 
+
 .social-hero {
 
   position: relative;
 
   width: 100%;
-  min-height: 620px;
+
+  /* KEEP YOUR ORIGINAL HERO HEIGHT */
+  /* Do not add a new min-height */
 
   display: flex;
   align-items: center;
@@ -14134,6 +14137,7 @@ body.newsletter-modal-open {
   background-color: #0F514F;
 
 }
+
 
 /* DARK OVERLAY */
 
