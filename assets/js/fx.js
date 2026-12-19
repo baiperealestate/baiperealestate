@@ -6,8 +6,8 @@
 // Exchange rates
 const exchangeRates = {
   XCG: 1,
-  USD: 0.56,
-  EUR: 0.52
+  USD: 0.5587,
+  EUR: 0.5225
 };
 
 // Current currency
