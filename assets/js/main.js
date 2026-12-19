@@ -105,49 +105,41 @@ document.addEventListener("DOMContentLoaded", () => {
             : "/assets/images/placeholder.jpg";
 
         card.innerHTML = `
-          <div class="listing-image">
+  <div class="listing-image">
+    <img src="${imgSrc}" alt="${item.title}" loading="lazy">
+    ${item.featured ? `<span class="badge">Featured</span>` : ""}
+  </div>
 
-            <img
-              src="${imgSrc}"
-              alt="${item.title}"
-              loading="lazy"
-            >
+  <div class="listing-content">
+    <h3>${item.title}</h3>
 
-            ${
-              item.featured
-                ? `<span class="badge">Featured</span>`
-                : ""
-            }
+    <p class="price" data-price="${Number(item.price)}">
+      ${formatPrice(Number(item.price))}
+    </p>
 
-          </div>
+    <p class="location">${item.location}</p>
 
-          <div class="listing-content">
+    <div class="listing-details">
+      ${item.bedrooms ? `
+        <span>🛏 ${item.bedrooms} Bedrooms</span>
+      ` : ""}
 
-            <h3>${item.title}</h3>
+      ${item.bathrooms ? `
+        <span>🛁 ${item.bathrooms} Bathrooms</span>
+      ` : ""}
 
-            <p class="price" data-price="${Number(item.price)}">
-              ${formatPrice(Number(item.price))}
-            </p>
+      ${item.size ? `
+        <span class="listing-size">⌂ ${item.size}</span>
+      ` : ""}
+    </div>
 
-            <p class="location">${item.location}</p>
-
-            <div class="cta">
-
-              <a
-                href="/${getCurrentLang() === "nl" ? "nl/" : ""}property.html?id=${item.id}"
-                class="btn"
-              >
-                ${
-                  getCurrentLang() === "nl"
-                    ? "Bekijk details"
-                    : "View Details"
-                }
-              </a>
-
-            </div>
-
-          </div>
-        `;
+    <div class="cta">
+      <a href="/${getCurrentLang() === "nl" ? "nl/" : ""}property.html?id=${item.id}" class="btn">
+        ${getCurrentLang() === "nl" ? "Bekijk details" : "View Details"}
+      </a>
+    </div>
+  </div>
+`;
 
         listingsContainer.appendChild(card);
 
