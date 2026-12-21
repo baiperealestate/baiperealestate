@@ -15750,3 +15750,85 @@ body.newsletter-modal-open {
   }
 
 }
+
+
+/* ==========================================
+   BAI PE GLOBAL FOOTER
+   Preserve the existing website footer design
+========================================== */
+
+.consultancy-page .bp-footer {
+  background: #0F514F;
+  color: #FFFFFF;
+  padding: 70px 0 25px;
+}
+
+.consultancy-page .bp-footer h3,
+.consultancy-page .bp-footer p,
+.consultancy-page .bp-footer a,
+.consultancy-page .bp-footer span {
+  font-family: inherit;
+}
+
+.consultancy-page .bp-footer h3 {
+  color: #D8AE5E;
+}
+
+.consultancy-page .bp-footer p {
+  color: rgba(255,255,255,0.78);
+}
+
+.consultancy-page .bp-footer a {
+  color: rgba(255,255,255,0.85);
+}
+
+.consultancy-page .bp-footer a:hover {
+  color: #D8AE5E;
+}
+
+.consultancy-page .bp-footer .bp-footer-main {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr 1fr;
+  gap: 55px;
+}
+
+.consultancy-page .bp-footer .bp-footer-hours {
+  margin-top: 45px;
+}
+
+.consultancy-page .bp-footer .bp-footer-bottom {
+  margin-top: 45px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.consultancy-page .bp-footer .bp-footer-legal {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.consultancy-page .bp-footer .bp-footer-logo img {
+  max-width: 190px;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  .consultancy-page .bp-footer .bp-footer-main {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .consultancy-page .bp-footer .bp-footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .consultancy-page .bp-footer .bp-footer-hours {
+    margin-top: 35px;
+  }
+}
